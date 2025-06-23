@@ -1,10 +1,13 @@
 # Terraform Usage Guide
 
-Terraform is an open-source tool for managing infrastructure as code. This guide demonstrates how to use Terraform and document its usage in a GitHub Wiki.
+Terraform is an open-source tool for managing infrastructure as
+code. This guide demonstrates how to use Terraform
+and document its usage in a GitHub Wiki.
 
 ## Step 1: Install Terraform
 
-Download and install Terraform from the [official website](https://www.terraform.io/downloads.html) or use a package manager:
+Download and install Terraform from the
+[official website](https://www.terraform.io/downloads.html) or use a package manager:
 
 ```bash
 sudo apt update
@@ -79,11 +82,6 @@ To document Terraform usage in the GitHub Wiki, follow these steps:
 
 3. Add the Terraform configuration and commands to the file:
 
-   ```markdown
-   # Terraform Usage
-
-   ## Configuration
-
    ```hcl
    provider "aws" {
      region = "us-east-1"
@@ -101,11 +99,11 @@ To document Terraform usage in the GitHub Wiki, follow these steps:
 
    ## Commands
 
+  ``` bash
    - Initialize Terraform: `terraform init`
    - Plan changes: `terraform plan`
    - Apply changes: `terraform apply`
    ```
-
 
 ## Additional Resources
 
