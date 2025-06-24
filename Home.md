@@ -111,7 +111,6 @@ To document Terraform usage in the GitHub Wiki, follow these steps:
 - [GitHub Wiki Documentation](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
 - [GitHub Actions Documentation](https://docs.github.com/en/actions)
 
-
 ## Nested Wikis
 
 - [Node](https://github.com/edtroleis/wiki2/wiki)
